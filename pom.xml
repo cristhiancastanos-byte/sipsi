@@ -24,7 +24,6 @@
       <version>6.1.0</version>
       <scope>provided</scope>
     </dependency>
-      <!-- CDI para contenedores Servlet (Tomcat 11) -->
       <dependency>
           <groupId>org.jboss.weld.servlet</groupId>
           <artifactId>weld-servlet-core</artifactId>
